@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "aethersort",
+  "version": "${version}",
+  "name": "AetherSort",
+  "description": "1-click client-side inventory & chest sorting (R / middle-click) plus automatic hotbar item & tool refill for Minecraft 26.3.",
+  "authors": [
+    "Fameboyq"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Fameboyq/AetherSort",
+    "sources": "https://github.com/Fameboyq/AetherSort",
+    "issues": "https://github.com/Fameboyq/AetherSort/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/aethersort/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fameboyq.aethersort.client.AetherSortClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
